@@ -1,3 +1,5 @@
+
+
 # 假如书籍会说话 (If Books Could Speak)
 
 让书籍"开口说话"——以第一人称视角，生成书籍自述视频。
@@ -58,6 +60,8 @@ pip install edge-tts imageio-ffmpeg pillow rembg onnxruntime
 ```
 
 > `rembg` + `onnxruntime` 用于 AI 抠图（U2Net 模型），首次使用会自动下载模型（约 170MB）。若无法安装 rembg，抠图脚本会自动回退到 PIL 颜色阈值法。
+
+> `assets/bgm_reading.mp3` 和 `assets/transition_sound.mp3` 需从 GitHub 仓库下载并放入 `assets/` 目录（见 `SKILL.md`「资源文件」）；未下载时视频仍可生成，仅无 BGM 和转场音效。
 
 可选：配置火山引擎 TTS（中文自然度更高，未配置则自动使用免费 edge-tts）
 
